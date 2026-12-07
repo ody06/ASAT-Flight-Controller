@@ -40,6 +40,12 @@ void ASAT_Motors::set_armed(bool armed) {
 		}
 }
 
+double* ASAT_Motors::get_motor_out() { return _motor_out; }
+
+double ASAT_Motors::get_throttle_sat_max() { return throttle_saturation_max; }
+
+double ASAT_Motors::get_throttle_sat_min() { return throttle_saturation_min; }
+
 void ASAT_Motors::mix_quad_x() {
 
 	_motor_out[0] = (_throttle_in + _roll_in + _pitch_in + _yaw_in)/4; //FR
